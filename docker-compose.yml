@@ -1,0 +1,12 @@
+services:
+  frontend:
+    image: gk_polus_frontend
+    container_name: gk_polus_frontend
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5045:3000"
+    restart: unless-stopped
+    env_file:
+      - .env

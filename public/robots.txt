@@ -1,0 +1,73 @@
+# ==========================================
+# 1. Правила для всех поисковых роботов
+# ==========================================
+User-agent: *
+Allow: /catalog/
+Allow: /product/
+Allow: /brands/
+Allow: /blog/
+Allow: /about/
+Allow: /delivery/
+Allow: /pay/
+Allow: /contacts/
+Allow: /sitemap.xml
+
+Disallow: /_nuxt/
+Disallow: /api/
+Disallow: /admin/
+Disallow: /backend/
+Disallow: /cart/
+Disallow: /profile/
+Disallow: /auth/
+Disallow: /login/
+Disallow: /register/
+Disallow: /favorits/
+Disallow: /favorites/
+Disallow: /comparison/
+Disallow: /search/
+Disallow: /*?*
+Disallow: /*.json$
+Disallow: /*.js$
+Disallow: /*.css$
+
+# ==========================================
+# 2. Особые правила для Яндекса
+# ==========================================
+User-agent: Yandex
+Allow: /catalog/
+Allow: /product/
+Allow: /brands/
+Allow: /blog/
+Allow: /about/
+Allow: /delivery/
+Allow: /pay/
+Allow: /contacts/
+Allow: /sitemap.xml
+
+Disallow: /_nuxt/
+Disallow: /api/
+Disallow: /admin/
+Disallow: /backend/
+Disallow: /cart/
+Disallow: /profile/
+Disallow: /auth/
+Disallow: /login/
+Disallow: /register/
+Disallow: /favorits/
+Disallow: /favorites/
+Disallow: /comparison/
+Disallow: /search/
+Disallow: /*?*
+Disallow: /*.json$
+Disallow: /*.js$
+Disallow: /*.css$
+
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&openstat
+Clean-param: sort&order&page&limit
+
+Host: https://gk-polus.ru
+
+# ==========================================
+# 3. Карта сайта
+# ==========================================
+Sitemap: https://gk-polus.ru/sitemap.xml

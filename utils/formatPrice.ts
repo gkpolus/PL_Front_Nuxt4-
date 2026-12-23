@@ -1,0 +1,4 @@
+export function formatPrice(value: number): string {
+  // return new Intl.NumberFormat('ru-RU').format(value) + ' руб';
+  return new Intl.NumberFormat('ru-RU').format(value);
+}
