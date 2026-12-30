@@ -1,0 +1,1896 @@
+<template>
+        <Head>
+      <Title>ГК ПОЛЮС | Доставка товаров</Title>
+      <Meta name="description" content="" />
+      </Head>
+  <div>
+    <BreadCrabms class="content"></BreadCrabms>
+    <PageTitle :title="'Доставка товаров'"></PageTitle>
+    <section class="content delivery_layer">
+      <IndexDelivery :hidden="false"></IndexDelivery>
+    </section>
+    <section class="content delivery_text br-5">
+      <h2>Условия доставки</h2>
+      
+      <p class="mw-700">
+        Доставка осуществляется по дорогам с твёрдым покрытием.
+        Разгрузка производится покупателем самостоятельно.
+        Водитель предварительно связывается с покупателем перед началом доставки.
+        Доставка производится после подтверждения покупателем принятия заказа.
+        В день доставки контактный телефон покупателя должен быть доступен.
+        При отсутствии покупателя или его представителя водитель ожидает 20 минут, затем возвращает товар на склад.
+      </p>
+      <span>Правила разгрузки:</span>
+      <p class="mw-700">
+        Разгрузка осуществляется покупателем самостоятельно.
+        Время на разгрузку зависит от веса заказа.
+        За превышение времени на разгрузку заказчик оплачивает простой.
+        При получении заказа покупатель проверяет товар по количеству и внешним дефектам.
+        После подписания документов претензии по количеству и внешним дефектам не принимаются.
+      </p>
+      <span>Подтверждение заказа:</span>
+      <p class="mw-700">Обязательства исполнителя по доставке считаются выполненными после подписания документов.
+        Покупатель обязан согласовать с менеджером новый срок доставки при переносе даты.</p>
+        <span class="big_h2">Сроки</span>
+        <ul>
+          <li>
+            <div>Москва</div>
+            <div>
+              <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14.25 3.5H13.5V2H12V3.5H6V2H4.5V3.5H3.75C2.9175 3.5 2.2575 4.175 2.2575 5L2.25 15.5C2.25 16.325 2.9175 17 3.75 17H14.25C15.075 17 15.75 16.325 15.75 15.5V5C15.75 4.175 15.075 3.5 14.25 3.5ZM14.25 15.5H3.75V8H14.25V15.5ZM6.75 11H5.25V9.5H6.75V11ZM9.75 11H8.25V9.5H9.75V11ZM12.75 11H11.25V9.5H12.75V11ZM6.75 14H5.25V12.5H6.75V14ZM9.75 14H8.25V12.5H9.75V14ZM12.75 14H11.25V12.5H12.75V14Z" fill="#CE2E41"/>
+              </svg>
+
+              до 2 дней</div>
+          </li>
+          <li>
+            <div>Московская область</div>
+            <div>
+              <svg width="14" height="15" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.25 1.5H11.5V0H10V1.5H4V0H2.5V1.5H1.75C0.9175 1.5 0.2575 2.175 0.2575 3L0.25 13.5C0.25 14.325 0.9175 15 1.75 15H12.25C13.075 15 13.75 14.325 13.75 13.5V3C13.75 2.175 13.075 1.5 12.25 1.5ZM12.25 13.5H1.75V6H12.25V13.5ZM4.75 9H3.25V7.5H4.75V9ZM7.75 9H6.25V7.5H7.75V9ZM10.75 9H9.25V7.5H10.75V9ZM4.75 12H3.25V10.5H4.75V12ZM7.75 12H6.25V10.5H7.75V12ZM10.75 12H9.25V10.5H10.75V12Z" fill="#CE2E41"/>
+              </svg>
+
+              до 2 дней</div>
+          </li>
+          <li>
+            <div>Тульская область</div>
+            <div>
+              <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14.25 3.5H13.5V2H12V3.5H6V2H4.5V3.5H3.75C2.9175 3.5 2.2575 4.175 2.2575 5L2.25 15.5C2.25 16.325 2.9175 17 3.75 17H14.25C15.075 17 15.75 16.325 15.75 15.5V5C15.75 4.175 15.075 3.5 14.25 3.5ZM14.25 15.5H3.75V8H14.25V15.5ZM6.75 11H5.25V9.5H6.75V11ZM9.75 11H8.25V9.5H9.75V11ZM12.75 11H11.25V9.5H12.75V11ZM6.75 14H5.25V12.5H6.75V14ZM9.75 14H8.25V12.5H9.75V14ZM12.75 14H11.25V12.5H12.75V14Z" fill="#CE2E41"/>
+              </svg>
+
+              до 2 дней</div>
+          </li>
+          <li>
+            <div>Рязанская область</div>
+            <div>
+              <svg width="14" height="15" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.25 1.5H11.5V0H10V1.5H4V0H2.5V1.5H1.75C0.9175 1.5 0.2575 2.175 0.2575 3L0.25 13.5C0.25 14.325 0.9175 15 1.75 15H12.25C13.075 15 13.75 14.325 13.75 13.5V3C13.75 2.175 13.075 1.5 12.25 1.5ZM12.25 13.5H1.75V6H12.25V13.5ZM4.75 9H3.25V7.5H4.75V9ZM7.75 9H6.25V7.5H7.75V9ZM10.75 9H9.25V7.5H10.75V9ZM4.75 12H3.25V10.5H4.75V12ZM7.75 12H6.25V10.5H7.75V12ZM10.75 12H9.25V10.5H10.75V12Z" fill="#CE2E41"/>
+              </svg>
+
+
+              до 2 дней</div>
+          </li>
+          <li>
+            <div>Калужская область</div>
+            <div>
+              
+              
+              <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14.25 3.5H13.5V2H12V3.5H6V2H4.5V3.5H3.75C2.9175 3.5 2.2575 4.175 2.2575 5L2.25 15.5C2.25 16.325 2.9175 17 3.75 17H14.25C15.075 17 15.75 16.325 15.75 15.5V5C15.75 4.175 15.075 3.5 14.25 3.5ZM14.25 15.5H3.75V8H14.25V15.5ZM6.75 11H5.25V9.5H6.75V11ZM9.75 11H8.25V9.5H9.75V11ZM12.75 11H11.25V9.5H12.75V11ZM6.75 14H5.25V12.5H6.75V14ZM9.75 14H8.25V12.5H9.75V14ZM12.75 14H11.25V12.5H12.75V14Z" fill="#CE2E41"/>
+              </svg>
+
+              до 2 дней</div>
+          </li>
+          <li>
+            <div>Тверская область</div>
+            <div>
+              <svg width="14" height="15" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.25 1.5H11.5V0H10V1.5H4V0H2.5V1.5H1.75C0.9175 1.5 0.2575 2.175 0.2575 3L0.25 13.5C0.25 14.325 0.9175 15 1.75 15H12.25C13.075 15 13.75 14.325 13.75 13.5V3C13.75 2.175 13.075 1.5 12.25 1.5ZM12.25 13.5H1.75V6H12.25V13.5ZM4.75 9H3.25V7.5H4.75V9ZM7.75 9H6.25V7.5H7.75V9ZM10.75 9H9.25V7.5H10.75V9ZM4.75 12H3.25V10.5H4.75V12ZM7.75 12H6.25V10.5H7.75V12ZM10.75 12H9.25V10.5H10.75V12Z" fill="#CE2E41"/>
+              </svg>
+
+
+              до 2 дней</div>
+          </li>
+          <li>
+            <div>Любые другие города</div>
+            <div>
+              <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14.25 3.5H13.5V2H12V3.5H6V2H4.5V3.5H3.75C2.9175 3.5 2.2575 4.175 2.2575 5L2.25 15.5C2.25 16.325 2.9175 17 3.75 17H14.25C15.075 17 15.75 16.325 15.75 15.5V5C15.75 4.175 15.075 3.5 14.25 3.5ZM14.25 15.5H3.75V8H14.25V15.5ZM6.75 11H5.25V9.5H6.75V11ZM9.75 11H8.25V9.5H9.75V11ZM12.75 11H11.25V9.5H12.75V11ZM6.75 14H5.25V12.5H6.75V14ZM9.75 14H8.25V12.5H9.75V14ZM12.75 14H11.25V12.5H12.75V14Z" fill="#CE2E41"/>
+              </svg>
+
+              по согласованию</div>
+          </li>
+        </ul>
+        <span>Срочная доставка</span>
+        <p class="df">
+          <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 0.5C3.584 0.5 0 4.084 0 8.5C0 12.916 3.584 16.5 8 16.5C12.416 16.5 16 12.916 16 8.5C16 4.084 12.416 0.5 8 0.5ZM6.4 12.5L2.4 8.5L3.528 7.372L6.4 10.236L12.472 4.164L13.6 5.3L6.4 12.5Z" fill="#CE2E41"/>
+            <path d="M6.4 12.5L2.4 8.5L3.528 7.372L6.4 10.236L12.472 4.164L13.6 5.3L6.4 12.5Z" fill="white"/>
+          </svg>
+
+          Возможна по согласованию</p>
+
+        <span class="big_h2">Самовывоз</span>
+        <p class="mw-700">Самовывоз заказа рекомендуем сделать после подтверждения его наличия оператором.
+При получении товара рекомендуется проверять его по количеству и качеству.
+Для юридических лиц: отгрузка товара производится при наличии удостоверения личности и оригинала доверенности на получение ТМЦ, либо уполномоченным лицом Заказчика с печатью.</p>
+<p class="mw-700">
+  Отгрузка товара осуществляется в рабочее время склада: ежедневно с 09:00 до 20:00.
+</p>
+<p class="mw-700">
+  Если при получении товар не соответствует заявленному количеству или качеству, Вы можете оформить возврат товара, и Вам будут возвращены денежные средства в полном объеме.
+</p>
+<p class="mw-700">
+
+После подписания товарно-сопроводительных документов, претензии по количеству не принимается.
+Срок хранения резерва – 3 дня с момента оплаты.
+</p>
+
+        <span>Адрес склада самовывоза</span>
+        <p class="df">
+          <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 0.5C3.584 0.5 0 4.084 0 8.5C0 12.916 3.584 16.5 8 16.5C12.416 16.5 16 12.916 16 8.5C16 4.084 12.416 0.5 8 0.5ZM6.4 12.5L2.4 8.5L3.528 7.372L6.4 10.236L12.472 4.164L13.6 5.3L6.4 12.5Z" fill="#CE2E41"/>
+            <path d="M6.4 12.5L2.4 8.5L3.528 7.372L6.4 10.236L12.472 4.164L13.6 5.3L6.4 12.5Z" fill="white"/>
+          </svg>
+
+          ул. Ленинская Слобода, 19, 4 этаж, офис 4047 (БЦ Омега Плаза)</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <span style="font-size: 25px;margin: 40px 0px 20px 0px;">Как доехать</span>
+
+
+                  <div class="delivery_maps">
+
+                  
+                  <Tabs value="0" class="delivery_tabs">
+                    <TabList>
+                        <Tab value="0">Автомобиль</Tab>
+                        <Tab value="1">Общественный транспорт</Tab>
+                    </TabList>
+                    <TabPanels>
+                        <TabPanel value="0">
+                            <p class="m-0" style="margin: 0;">
+                              <p style="display: flex;flex-direction: column;margin: 0;">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar sic tempor. Sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus pronin sapien nunc accuan eget.                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar sic tempor. Sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus pronin sapien nunc accuan eget.
+                                
+                                <NuxtLink to="https://yandex.ru/maps/" target="_blank"style="display: flex; font-size: 16px;gap:10px;font-weight: 500;margin: 20px 0px 0px 0px;">Постройте маршрут на <span style="font-size: 16px;padding: 0;margin: 0;color: #CE2E41;">Яндекс Картах</span></NuxtLink>
+                                
+                              </p>
+                            </p>
+                        </TabPanel>
+                        <TabPanel value="1">
+                            <p class="m-0" style="margin: 0;">
+                              <p style="display: flex;flex-direction: column;margin: 0;">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar sic tempor. Sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus pronin sapien nunc accuan eget.                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar sic tempor. Sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus pronin sapien nunc accuan eget.
+                                
+                                <NuxtLink to="https://yandex.ru/maps/" target="_blank"style="display: flex; font-size: 16px;gap:10px;font-weight: 500;margin: 20px 0px 0px 0px;">Постройте маршрут на <span style="font-size: 16px;padding: 0;margin: 0;color: #CE2E41;">Яндекс Картах</span></NuxtLink>
+
+
+                              </p>
+                            </p>
+                        </TabPanel>
+                    </TabPanels>
+                  </Tabs>
+
+                  <div class="delivery_map">
+                      <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3Ac52f753d40a6f540aa5a5586e8a0b2ee7b1bea06166b18d7c640712ad13d78f8&amp;source=constructor" width="100%" height="400" frameborder="0"></iframe>
+                  </div>
+                  </div>
+
+
+
+
+
+
+
+                          <span class="big_h2">Способы</span>
+        <p class="df">
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.54102 2H2.43945C2.19676 2 2 2.19676 2 2.43945V3.46484H6.98047V2.43945C6.98047 2.19676 6.78371 2 6.54102 2Z" fill="#CE2E41"/>
+<path d="M16.7792 6.18913C16.6426 6.11079 16.4746 6.11146 16.3387 6.19098L11.9902 8.73395V6.57031C11.9902 6.41287 11.906 6.26747 11.7695 6.18913C11.6329 6.11079 11.4649 6.11146 11.3289 6.19098L6.98047 8.73395V4.34375H2V16.5605C2 16.8032 2.19676 17 2.43945 17H16.5605C16.8032 17 17 16.8032 17 16.5605V6.57031C17 6.41287 16.9158 6.26747 16.7792 6.18913ZM8.73828 13.9092C8.73828 14.1519 8.54152 14.3486 8.29883 14.3486H6.54102C6.29832 14.3486 6.10156 14.1519 6.10156 13.9092V12.1514C6.10156 11.9087 6.29832 11.7119 6.54102 11.7119H8.29883C8.54152 11.7119 8.73828 11.9087 8.73828 12.1514V13.9092ZM13.748 13.9092C13.748 14.1519 13.5513 14.3486 13.3086 14.3486H11.5508C11.3081 14.3486 11.1113 14.1519 11.1113 13.9092V12.1514C11.1113 11.9087 11.3081 11.7119 11.5508 11.7119H13.3086C13.5513 11.7119 13.748 11.9087 13.748 12.1514V13.9092Z" fill="#CE2E41"/>
+</svg>
+
+
+          Доставка напрямую с завода</p>
+                  <p class="df">
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.2701 3.33008H1.49866C1.21061 3.33008 0.984375 3.55631 0.984375 3.84436V10.0158C0.984375 10.2986 1.21061 10.5301 1.49866 10.5301H11.2701C11.5529 10.5301 11.7844 10.2986 11.7844 10.0158V3.84436C11.7844 3.55631 11.553 3.33008 11.2701 3.33008Z" fill="#CE2E41"/>
+<path d="M0.980469 13.1013C0.980469 13.3841 1.2119 13.6156 1.49475 13.6156H2.05018C2.26618 12.5407 3.15075 11.6973 4.25133 11.5584H1.4999C1.3147 11.5584 1.14509 11.5275 0.980469 11.4658V13.1013Z" fill="#CE2E41"/>
+<path d="M15.862 13.6157H16.4997C16.7826 13.6157 17.014 13.3842 17.014 13.1014V8.59622C17.014 7.78874 15.0443 5.90137 13.9644 5.90137H12.8124V10.0157C12.8124 10.8642 12.118 11.5585 11.2695 11.5585H4.91797C6.01859 11.6974 6.90316 12.5407 7.11911 13.6157H10.7911C11.0277 12.4328 12.0717 11.5328 13.3266 11.5328C14.5763 11.5327 15.6254 12.4327 15.862 13.6157ZM13.6557 7.16646C16.2889 7.03789 16.1809 9.75846 16.1809 9.75846H13.6557V7.16646Z" fill="#CE2E41"/>
+<path d="M13.3266 15.6703C14.1844 15.6703 14.8797 14.9749 14.8797 14.1171C14.8797 13.2593 14.1844 12.564 13.3266 12.564C12.4688 12.564 11.7734 13.2593 11.7734 14.1171C11.7734 14.9749 12.4688 15.6703 13.3266 15.6703Z" fill="#CE2E41"/>
+<path d="M4.58439 15.6703C5.44217 15.6703 6.13754 14.9749 6.13754 14.1171C6.13754 13.2593 5.44217 12.564 4.58439 12.564C3.72662 12.564 3.03125 13.2593 3.03125 14.1171C3.03125 14.9749 3.72662 15.6703 4.58439 15.6703Z" fill="#CE2E41"/>
+</svg>
+
+
+          Доставка своим автотранспортом</p>
+                  <p class="df">
+<svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.3595 14.9736V15.6633H11.4805V14.9736H10.6445V17.0002H13.1766V14.9736H12.3595Z" fill="#CE2E41"/>
+<path d="M3.82422 10.0591H13.1786V11.0695H3.82422V10.0591Z" fill="#CE2E41"/>
+<path d="M8.94939 11.9487V12.6384H8.07037V11.9487H7.23438V14.0943H9.76649V11.9487H8.94939Z" fill="#CE2E41"/>
+<path d="M3.82422 8.2583H13.1786V9.18077H3.82422V8.2583Z" fill="#CE2E41"/>
+<path d="M12.3595 12.6384H11.4805V11.9487H10.6445V14.0943H13.1766V11.9487H12.3595V12.6384Z" fill="#CE2E41"/>
+<path d="M16.0018 4.99076L8.50091 2L1 4.99076V17H2.945V7.37888H14.0575V17H16.0018V4.99076ZM10.6988 6.16059H6.30305V5.28157H10.6988V6.16059Z" fill="#CE2E41"/>
+<path d="M8.94939 14.9736V15.6633H8.07037V14.9736H7.23438V17.0002H9.76649V14.9736H8.94939Z" fill="#CE2E41"/>
+<path d="M5.53923 14.9736V15.6633H4.66022V14.9736H3.82422V17.0002H6.35636V14.9736H5.53923Z" fill="#CE2E41"/>
+<path d="M6.35636 11.9487H5.53923V12.6384H4.66022V11.9487H3.82422V14.0943H6.35636V11.9487Z" fill="#CE2E41"/>
+</svg>
+
+
+          Самовывоз с нашего склада</p>
+
+
+
+
+          
+          <span class="big_h2">Виды</span>
+          <p class="mw-700">
+            «В течение дня» - доставка товара осуществляется с 09:00 до 21:00.
+          </p>
+          <p class="mw-700">
+            «4-х часовая» - доставка осуществляется в 4-х часовой интервал, выбранный Вами.
+          </p>
+          <p class="mw-700">
+            «Точно ко времени» - доставка осуществляется в часовой интервал, выбранный Вами. Но заказ должен быть сделан не позднее 4-х часов до назначенного время.
+          </p>
+          <p class="mw-700">
+            «Доставка манипулятором» - доставка осуществляется на следующий день после дня оформления заказа, либо в другой указанный Вами день. Стоимость доставки рассчитывается менеджером.
+          </p>
+          
+          <span class="big_h2">Стоимость доставки</span>
+          <p class="mw-700">
+            Стоимость доставки не включает в себя разгрузку, подъём и перенос товаров.
+          </p>
+          <p class="mw-700">
+            Стоимость разгрузки, подъёма и переноса товаров рассчитывается отдельно.
+          </p>
+          <p class="mw-700">
+            В случае отсутствия покупателя или его представителя доставка повторяется, но оплачивается повторно.
+          </p>
+          <p class="mw-700">
+            Покупатель имеет право перенести дату доставки не менее чем за один день до новой даты.
+          </p>
+          <p class="mw-700">
+            Простои оплачиваются заказчиком в случае превышения времени на разгрузку.
+          </p>
+
+
+
+        <Tabs value="0" style="margin: 20px 0px 0px 0px;" class="delivery">
+        <TabList style="margin: 0px 0px 0px 0px;padding: 0px 0px 0px 0px;">
+            <Tab value="0" style="padding: 0;margin: 0;">Москва</Tab>
+            <Tab value="1" style="padding: 0;margin: 0;">Регионы</Tab>
+        </TabList>
+        <TabPanels>
+            <TabPanel value="0" style="margin: 0;padding: 0;">
+                <p class="m-0" style="margin: 0;padding: 0;">
+                  <p>
+          <!-- <table border="1" class="delivery_table">
+    <thead>
+        <tr>
+            <th></th>
+            <th></th>
+            <th>Москва в пределах МКАД до ТТК</th>
+            <th>Внутрь ТТК</th>
+            <th>Внутрь СК</th>
+            <th>КМ за МКАД начиная с 5 км от МКАД</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Газель</td>
+            <td>1500 кг 12м3</td>
+            <td>3500</td>
+            <td>4000</td>
+            <td>4500</td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td>3 тонник</td>
+            <td>3000 кг 20м3</td>
+            <td>6500</td>
+            <td>7500</td>
+            <td>8500</td>
+            <td>22</td>
+        </tr>
+        <tr>
+            <td>5 тонник</td>
+            <td>5000 кг 28м3</td>
+            <td>7500</td>
+            <td>7500</td>
+            <td>10000</td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td>5 тонн 45м3</td>
+            <td>5000 кг 35м3</td>
+            <td>8500</td>
+            <td>10000</td>
+            <td>14000-14500</td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td>10 тонн</td>
+            <td>10000 кг 28м3</td>
+            <td>12000</td>
+            <td>13000-13500</td>
+            <td>16500-17000</td>
+            <td>35</td>
+        </tr>
+        <tr>
+            <td>10 тонн 60м3</td>
+            <td>10000 кг 44м3</td>
+            <td>14000 (+1000 бок)</td>
+            <td>15000-15500</td>
+            <td>21000</td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td>20 тонн 60м3</td>
+            <td>20000 кг 76м3</td>
+            <td>18000 (+1500 бок)</td>
+            <td>19500-20000</td>
+            <td>21000</td>
+            <td>50</td>
+        </tr>
+    </tbody>
+          </table> -->
+                 
+        
+        <table border="1" cellpadding="6" cellspacing="0" class="delivery_table">
+  <thead style=" background-color: #f5f5f5;   border-bottom: 2px solid;">
+    <tr>
+      <th v-for="(col, cIndex) in table.columns" :key="cIndex">
+        <input v-model="table.columns[cIndex]" />
+        <!-- <button @click="removeColumn(index)">❌</button> -->
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr v-for="(row, index) in table.rows" :key="row.id" style="border-bottom: 2px solid;">
+      <!-- первая колонка -->
+      <td style="border: 1px solid;">
+        <input v-model="row.label" />
+      </td>
+      <!-- остальные ячейки -->
+      <td v-for="(cell, cIndex) in row.values" :key="cIndex" style="border: 1px solid;">
+        <input v-model="row.values[cIndex]" />
+      </td>
+      <!-- <button @click="removeRow(index)">❌</button> -->
+    </tr>
+  </tbody>
+</table>
+        
+        </p>
+                </p>
+            </TabPanel>
+            <TabPanel value="1" style="margin: 0;padding: 0;">
+                <p class="m-0" style="margin: 0;padding: 0;">
+                  <p>
+          <!-- <table border="1" class="delivery_table">
+    <thead>
+        <tr>
+            <th></th>
+            <th></th>
+            <th>Москва в пределах МКАД до ТТК</th>
+            <th>Внутрь ТТК</th>
+            <th>Внутрь СК</th>
+            <th>КМ за МКАД начиная с 5 км от МКАД</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Газель</td>
+            <td>1500 кг 12м3</td>
+            <td>3500</td>
+            <td>4000</td>
+            <td>4500</td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td>3 тонник</td>
+            <td>3000 кг 20м3</td>
+            <td>6500</td>
+            <td>7500</td>
+            <td>8500</td>
+            <td>22</td>
+        </tr>
+        <tr>
+            <td>5 тонник</td>
+            <td>5000 кг 28м3</td>
+            <td>7500</td>
+            <td>7500</td>
+            <td>10000</td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td>5 тонн 45м3</td>
+            <td>5000 кг 35м3</td>
+            <td>8500</td>
+            <td>10000</td>
+            <td>14000-14500</td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td>10 тонн</td>
+            <td>10000 кг 28м3</td>
+            <td>12000</td>
+            <td>13000-13500</td>
+            <td>16500-17000</td>
+            <td>35</td>
+        </tr>
+        <tr>
+            <td>10 тонн 60м3</td>
+            <td>10000 кг 44м3</td>
+            <td>14000 (+1000 бок)</td>
+            <td>15000-15500</td>
+            <td>21000</td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td>20 тонн 60м3</td>
+            <td>20000 кг 76м3</td>
+            <td>18000 (+1500 бок)</td>
+            <td>19500-20000</td>
+            <td>21000</td>
+            <td>50</td>
+        </tr>
+    </tbody>
+          </table> -->
+                 
+        
+        <table border="1" cellpadding="6" cellspacing="0" class="delivery_table">
+  <thead style=" background-color: #f5f5f5;   border-bottom: 2px solid;">
+    <tr>
+      <th v-for="(col, cIndex) in table.columns" :key="cIndex">
+        <input v-model="table.columns[cIndex]" />
+        <!-- <button @click="removeColumn(index)">❌</button> -->
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr v-for="(row, index) in table.rows" :key="row.id" style="border-bottom: 2px solid;">
+      <!-- первая колонка -->
+      <td style="border: 1px solid;">
+        <input v-model="row.label" />
+      </td>
+      <!-- остальные ячейки -->
+      <td v-for="(cell, cIndex) in row.values" :key="cIndex" style="border: 1px solid;">
+        <input v-model="row.values[cIndex]" />
+      </td>
+      <!-- <button @click="removeRow(index)">❌</button> -->
+    </tr>
+  </tbody>
+</table>
+        
+        </p>
+                </p>
+            </TabPanel>
+        </TabPanels>
+      </Tabs>
+
+
+
+
+          
+    </section>
+
+
+    <section class="content contact_section">
+      <form action="" @submit.prevent="submitForm">
+        <div class="form_title">
+          <h2>
+            Рассчитайте стоимость     
+          </h2>
+          <p><svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 0.5C4.032 0.5 0 4.532 0 9.5C0 14.468 4.032 18.5 9 18.5C13.968 18.5 18 14.468 18 9.5C18 4.532 13.968 0.5 9 0.5ZM7.2 14L2.7 9.5L3.969 8.231L7.2 11.453L14.031 4.622L15.3 5.9L7.2 14Z" fill="#CE2E41"/>
+<path d="M7.2 14L2.7 9.5L3.969 8.231L7.2 11.453L14.031 4.622L15.3 5.9L7.2 14Z" fill="white"/>
+</svg>
+ Перезвоним в течение  15 минут рассчитаем стоимость и при необходимости подберем стройматериалы</p>
+        </div>
+        <div class="inputtextarea_layout">
+          
+          <div class="delivery_inputs">
+          <input type="text" v-model="user_address" placeholder="Укажите адрес доставки" requaired>
+          <input type="number" v-model="phone" placeholder="Ваш телефон *" required>
+          <textarea name="" id="" v-model="text" class="display_phone" placeholder="Напишите подробности (какие товары, количество и прочее)" required></textarea>
+          <button class="button" type="submit">
+            Рассчитать стоимость доставки
+            <svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3.5 10.59L8.08 6L3.5 1.41L4.91 0L10.91 6L4.91 12L3.5 10.59Z" fill="white"/>
+            </svg>
+          </button>
+          </div>
+
+          <div class="delivery_textarea">
+          <textarea name="" id="" v-model="text" class="display_desktop" placeholder="Напишите подробности (какие товары, количество и прочее)" required></textarea>
+
+          <div class="delivery_form_contants"><span @click="window.location.href = 'tel:+7 (901) 469-19-10';"><svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin: 0px 15px 0px 0px;"><path d="M4.12 7.79488C5.56 10.6249 7.88 12.9349 10.71 14.3849L12.91 12.1849C13.18 11.9149 13.58 11.8249 13.93 11.9449C15.05 12.3149 16.26 12.5149 17.5 12.5149C18.05 12.5149 18.5 12.9649 18.5 13.5149V17.0049C18.5 17.5549 18.05 18.0049 17.5 18.0049C8.11 18.0049 0.5 10.3949 0.5 1.00488C0.5 0.454883 0.95 0.00488281 1.5 0.00488281H5C5.55 0.00488281 6 0.454883 6 1.00488C6 2.25488 6.2 3.45488 6.57 4.57488C6.68 4.92488 6.6 5.31488 6.32 5.59488L4.12 7.79488Z" fill="#CE2E41"></path></svg> +7 (901) 469-19-10 </span><a><svg width="31" height="30" viewBox="0 0 31 30" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="0.5" y="0.00488281" width="30" height="30" rx="5" fill="#2AABEE"></rect><path fill-rule="evenodd" clip-rule="evenodd" d="M7.28977 14.8466C11.6626 12.9414 14.5785 11.6854 16.0374 11.0786C20.2031 9.34592 21.0687 9.04494 21.6329 9.035C21.757 9.03282 22.0344 9.06357 22.2141 9.2094C22.3659 9.33253 22.4076 9.49887 22.4276 9.61562C22.4476 9.73236 22.4725 9.99831 22.4527 10.2061C22.2269 12.578 21.2502 18.3338 20.7533 20.9904C20.543 22.1144 20.129 22.4913 19.7281 22.5282C18.8571 22.6084 18.1956 21.9525 17.3519 21.3995C16.0317 20.5341 15.2859 19.9954 14.0044 19.1509C12.5235 18.175 13.4835 17.6386 14.3275 16.762C14.5484 16.5325 18.3864 13.0416 18.4607 12.7249C18.4699 12.6853 18.4786 12.5377 18.3909 12.4597C18.3032 12.3818 18.1737 12.4084 18.0803 12.4296C17.9479 12.4597 15.8389 13.8537 11.7532 16.6116C11.1546 17.0227 10.6123 17.2229 10.1265 17.2124C9.59094 17.2009 8.5607 16.9096 7.79483 16.6607C6.85545 16.3553 6.10886 16.1939 6.17387 15.6753C6.20773 15.4052 6.5797 15.1289 7.28977 14.8466Z" fill="white"></path></svg></a><a><svg width="31" height="30" viewBox="0 0 31 30" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="0.5" y="0.00488281" width="30" height="30" rx="5" fill="#2CD44A"></rect><path d="M15.756 7.12354H15.7522C11.5468 7.12354 8.12695 10.5443 8.12695 14.7507C8.12695 16.4191 8.66467 17.9655 9.57897 19.2211L8.62844 22.0546L11.5601 21.1174C12.7661 21.9163 14.2048 22.3778 15.756 22.3778C19.9614 22.3778 23.3812 18.9561 23.3812 14.7507C23.3812 10.5453 19.9614 7.12354 15.756 7.12354ZM20.194 17.894C20.01 18.4136 19.2797 18.8445 18.6972 18.9704C18.2987 19.0552 17.7781 19.1229 16.0258 18.3964C13.7844 17.4678 12.3409 15.1902 12.2284 15.0424C12.1207 14.8946 11.3227 13.8364 11.3227 12.7419C11.3227 11.6474 11.8785 11.1144 12.1026 10.8856C12.2866 10.6978 12.5907 10.612 12.8825 10.612C12.9768 10.612 13.0617 10.6168 13.138 10.6206C13.362 10.6301 13.4745 10.6435 13.6223 10.9972C13.8063 11.4405 14.2544 12.535 14.3078 12.6475C14.3621 12.76 14.4165 12.9125 14.3402 13.0603C14.2687 13.2128 14.2058 13.2805 14.0933 13.4102C13.9808 13.5398 13.874 13.639 13.7615 13.7782C13.6585 13.8993 13.5422 14.0289 13.6719 14.253C13.8015 14.4723 14.2496 15.2035 14.9094 15.7908C15.7607 16.5487 16.451 16.7909 16.6979 16.8939C16.8819 16.9701 17.1012 16.952 17.2356 16.809C17.4063 16.625 17.617 16.3199 17.8315 16.0196C17.9841 15.8042 18.1766 15.7775 18.3788 15.8537C18.5847 15.9252 19.6744 16.4639 19.8985 16.5754C20.1225 16.6879 20.2703 16.7413 20.3246 16.8357C20.378 16.9301 20.378 17.3734 20.194 17.894Z" fill="white"></path></svg></a></div>
+          </div>
+
+
+
+        </div>
+
+                  <label for="">
+            <input type="checkbox" checked>
+            Нажимая на кнопку, Вы даете согласие на обработку Ваших персональных данных на условиях и для целей, определенных в политике конфиденциальности, политике обработки персональных данных и пользовательском соглашенииНажимая на кнопку, Вы даете согласие на обработку Ваших персональных данных на условиях и для целей, определенных в политике конфиденциальности, политике обработки персональных данных и пользовательском соглашении          </label>
+      </form>
+    </section>
+
+
+
+
+
+
+
+    
+    <!-- <IndexInfoProducts></IndexInfoProducts> -->
+ 
+
+    <!-- <IndexTrends></IndexTrends> -->
+    <!-- <IndexGiveLead></IndexGiveLead> -->
+    <!-- <IndexLoremIpsum></IndexLoremIpsum> -->
+  </div>  
+</template>
+<script lang="ts" setup>
+import Tabs from 'primevue/tabs';
+import TabList from 'primevue/tablist';
+import Tab from 'primevue/tab';
+import TabPanels from 'primevue/tabpanels';
+import TabPanel from 'primevue/tabpanel';
+import Accordion from 'primevue/accordion';
+import AccordionPanel from 'primevue/accordionpanel';
+import AccordionHeader from 'primevue/accordionheader';
+import AccordionContent from 'primevue/accordioncontent';
+definePageMeta({
+  layout: 'page',
+  title: 'Доставка',
+  description: 'Доставка',
+  breadcrumbs: [
+  {
+    title: 'Доставка',
+    url: '/pay'
+  }
+  ],
+  breadcrumbsTitle: 'Доставка',
+  breadcrumbsDescription: 'Доставка'
+})
+
+
+
+const table = ref({
+  columns: [
+    'Груз',
+    'Москва в пределах МКАД до ТТК',
+    'Внутри ТТК',
+    'Внутри СК',
+    'КМ за МКАД начиная с 5 км от МКАД'
+  ],
+  rows: []
+})
+const seoText = ref('')
+const seoId = ref<number | null>(null)
+// Загрузка SEO текста
+async function fetchData() {
+  try {
+    const { data } = await axios.get(apiConfig.delivery)
+
+    if (!Array.isArray(data) || !data[0]) {
+      table.value = { columns: [], rows: [] }
+      return
+    }
+
+    const seo = data[0]
+
+    seoId.value = seo.id
+
+    const delivery = seo.delivery_table ?? { columns: [], rows: [] }
+
+    table.value = {
+      columns: [...delivery.columns],
+      rows: delivery.rows.map((row: any) => ({
+        label: row.label,
+        values: [...row.values]
+      }))
+    }
+
+  } catch (error) {
+    console.error('Ошибка при загрузке:', error)
+    table.value = { columns: [], rows: [] }
+  }
+  
+}
+
+onMounted(() => {
+fetchData()
+})
+const phone = ref('')
+const email = ref('')
+const text = ref('')
+const user_name = ref('')
+const user_address = ref('')
+import {apiConfig} from '~/api/api';
+import axios from 'axios';
+async function submitForm() {
+  // if (!validateForm()) {
+  //   alert('Пожалуйста, введите корректные данные.');
+  //   return;
+  // }
+  try {
+    const response = await axios.post(apiConfig.tickets_all, {
+      phone: phone.value,
+      communication_method: 'Телефон',
+      email: email.value,
+      text: text.value,
+      user_name: user_name.value,
+      user_address: user_address.value,
+      page: window.location.href,
+      ticket_name: 'Доставка товаров'
+    });
+    if (response.status === 201) {
+      navigateTo('/pay-finish');
+    }
+  } catch (error){
+    alert('Ошибка при отправке формы. Попробуйте позже.');
+    return;
+  }
+  // Логика отправки формы
+  // alert('Форма отправлена!');
+}
+</script>
+<style scoped>
+.delivery_text.delivery_text p{width:100%;overflow-x: auto;}
+.delivery_form_contants{
+  display: flex!IMPORTANT;
+  flex-direction: row!IMPORTANT;
+  width: 100%!IMPORTANT;
+  align-items: center!IMPORTANT;
+  gap: 10px!IMPORTANT;
+  margin: 20px 0px 0px 20px!IMPORTANT;
+
+  span{
+    display: flex;
+  }
+}
+.contact_section{
+  form{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+  }
+}
+.form_title{
+  width: 100%!IMPORTANT;
+}
+.inputtextarea_layout{
+  width: 100%!IMPORTANT;max-width: 100%!IMPORTANT;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-direction: row!IMPORTANT;
+}
+@media (max-width: 768px){
+  .inputtextarea_layout{
+    flex-direction: column!IMPORTANT;
+  }
+  .delivery_inputs{
+    width: 100%!IMPORTANT;
+  }
+  .delivery_textarea{
+    width: 100%!IMPORTANT;
+  }
+  .delivery_form_contants{
+    margin: 20px 0px 0px 0px!IMPORTANT;
+    flex-direction: column!IMPORTANT;
+    flex-direction: row!IMPORTANT;
+  }
+}
+.delivery_inputs{
+  width: calc(50% - 5px);
+}
+.delivery_textarea{
+  width: calc(50% - 5px);
+}
+.p-tablist-tab-list{
+  padding: 0!IMPORTANT;
+  margin: 0!IMPORTANT;
+}
+.delivery_table{
+  width:100%;
+  border: 1px solid #95959540;
+  padding: 10px 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #777777;
+  margin: 0px 0px 0px 0px;
+  min-width: 768px;
+
+  tr{
+    border-bottom: 1px solid #95959540;
+  }
+  td{
+    padding: 10px 10px;
+    border: 1px solid #95959540;
+  }
+  thead{
+    tr{
+      padding: 10px 10px;
+      color: #000000;
+    }
+    th{
+      padding: 10px 10px;
+      border: 1px solid #95959540;
+    }
+  }
+}
+.big_h2{font-size: 30px!IMPORTANT;margin: 20px 0px 0px 0px;}
+.delivery_maps{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.delivery_tabs{
+  width: calc(50% - 10px);
+}
+
+.delivery_map{
+  width: calc(50% - 10px);
+}
+@media (max-width: 768px){
+  .delivery_maps{
+    flex-direction: column;
+  }
+  .delivery_tabs{
+    width: 100%;
+  }
+  .delivery_map{
+    width: 100%;
+  }
+}
+.delivery_text{
+  padding: 40px 40px 40px 40px;
+  background-color: #FFFFFF;
+  margin: auto auto 40px auto;
+  
+  && h2{
+    font-size: 30px;
+    font-weight: 700;
+  }
+  && p{
+    margin: 20px 0px 0px 0px;
+    display: flex;
+    gap: 10px;
+  }
+  
+  && span{
+    font-size: 20px;
+    font-weight: 700;
+    margin: 20px 0px 0px 0px;
+    display: flex;
+  }
+  && ul{
+    margin: 20px 0px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    div{
+      width: 50%;
+      width: 100%;
+      max-width: 250px;
+      width: 200px;
+      display: flex;
+      align-items: center;
+
+      svg{
+        min-width: 16px;
+        min-height: 16px;
+        max-width: 16px;
+        max-height: 16px;
+      }
+    }
+  }
+}
+
+.ul-text{
+  width: 100%;
+  border-radius: 5px;
+  background-color: #FFFFFF;
+  padding: 40px 40px 40px 40px;
+
+  && span{
+    font-weight: 700;
+    margin: 0px 0px 10px 0px;
+    display: flex;
+  }
+
+  && p{
+    margin: 0px 0px 10px 0px;
+  }
+}
+
+.pay_ul_layer{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.ul_info{
+  display: flex;
+  align-items: flex-start;
+  max-width: 404px;
+  width: 100%;
+  border-radius: 5px;
+  padding: 20px 20px 20px 40px;
+  background-color: #FFFFFF;
+  position: relative;
+  max-height: max-content;
+
+  && svg{
+    position: absolute;
+    left: -25px;
+  }
+  
+  && span{
+    font-size: 20px;
+    font-weight: 700;
+  }
+}
+
+.ul{
+  display: flex;
+  width: 50%;
+  flex-wrap: wrap;
+  gap: 4%;
+  justify-content: flex-end;
+}
+
+.ul_card{
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+  background-color: #FFFFFF;
+  padding: 20px 20px 20px 20px;
+  margin: 0px 0px 4% 0px;
+  width: 48%;
+
+  && svg{
+    margin: 0px 15px 0px 0px;
+    min-width: 50px;
+    min-height: 50px;
+  }
+}
+
+
+.ul_ul_ul{
+  gap: 0;
+  width: 40%;
+}
+.pay_section{
+  margin: auto auto 125px auto;
+}
+
+.phusic_info{
+  width: 100%;
+  padding: 40px 40px 40px 40px;
+  background-color: #FFFFFF;
+  border-radius: 5px;
+  display: flex;
+
+  && div{
+    display: flex;
+    align-items: center
+  }
+
+  && span{
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0px 0px 10px 0px;
+  }
+
+  && a{
+    margin: 0px 5px 0px 0px;
+  }
+}
+
+.phusic_info div:first-child{
+  flex-direction: column;
+  align-items: flex-start;
+  width: 50%;
+  
+}
+.phusic_info div:last-child{
+  flex-direction: row;
+  width: 50%;
+}
+.physic_number{
+  display: flex;
+  align-items: center;
+  flex-direction: row!IMPORTANT;
+  margin: 0px 20px 0px 0px;
+  font-size: 20px;
+  max-width: max-content;
+  line-height: 0.9;
+  
+  && svg{
+    margin: 0px 10px 0px 0px;
+  }
+}
+.pay_physics_layer{
+  display: flex;
+  justify-content: space-between;
+  gap: 2%;
+  flex-wrap: wrap;
+}
+
+.physic{
+  display: flex;
+  gap: 2%;
+  flex-wrap: wrap;
+  width: 49%;
+  justify-content: flex-end;
+
+  && .fuck{
+    background-color: #FFFFFF;
+    height: max-content;
+    padding: 20px 20px 20px 29px;
+    gap: 10px;
+
+    span{
+      font-size: 20px;
+      margin: 0px 0px 0px 0px;
+    }
+
+    p{
+      font-size: 15px;
+    }
+    
+    svg{
+      top: 15px;
+    }
+  }
+}
+
+.pay_physics_layer .physic:first-child{
+  justify-content: flex-start
+}
+.physic_card{
+  background-color: #FFFFFF;
+  border-radius: 5px;
+  padding: 20px 20px 20px 20px;
+  width: 49%;
+  margin: 0% 0% 2% 0%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  && svg{
+    min-width: 50px;
+    min-height: 50px;
+  }
+}
+
+
+.contact_section{
+  background-color: #272727;
+  border-radius: 5px;
+  color: #FFFFFF;
+  margin: auto auto 125px auto;
+
+  && h2{
+    font-size: 35px;
+    font-weight: 700;
+  }
+
+  && p{
+    font-size: 20px;
+  }
+
+  && div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 50%;
+  }
+
+  && form{
+    padding: 40px 40px 40px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    textarea{
+      padding: 20px 20px 20px 20px;
+      border-radius: 5px;
+      color: #272727;
+    }
+    
+    input{
+      padding: 15px 20px 15px 20px;
+      border-radius: 5px;
+      color: #272727;
+
+    }
+    
+    label{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      color: #959595;
+
+      input{
+        margin: 0px 10px 0px 0px;
+      }
+    }
+  }
+}
+
+.faq_section{
+  padding: 0px 0px 125px 0px;
+}
+.p-accordioncontent-content{
+  border: none;
+  padding: 0;
+  outline: none;
+  border-style: none;
+  border-color: #FFFFFF!IMPORTANT;
+}
+.p-tabpanels{
+  border: none!IMPORTANT;
+  outline: none!IMPORTANT;
+  background-color: inherit!IMPORTANT;
+  background: inherit!IMPORTANT;
+  border-radius: 5px;
+  overflow: hidden;
+  border-style: none;
+  border-color: #FFFFFF!IMPORTANT;
+}
+.p-tabpanel{
+  border: none;
+  border-style: none;
+  border-color: #FFFFFF!IMPORTANT;
+}
+.p-accordionheader{
+  padding: 20px;
+  border: none;
+  border-style: none;
+  border-color: #FFFFFF!IMPORTANT;
+}
+.p-accordioncontent-content{
+  border: none;
+  padding: 20px;
+  border-style: none;
+  border-color: #FFFFFF!IMPORTANT;
+
+  && p{
+    border: none!IMPORTANT;
+    padding: 20px;
+    border-style: none;
+    border-color: #FFFFFF;
+  }
+}
+.p-accordionpanel:not(.p-disabled).p-accordionpanel-active > .p-accordionheader{
+  color: #FFFFFF;
+  background-color: #272727;
+  border: none;
+}
+.garantiya_contacts{
+  background-color: #272727;
+  padding: 40px 40px 40px 40px;
+  border-radius: 5px;
+  position: relative;
+  margin: 0 auto 150px auto;
+  max-width: 1320px;
+  overflow: hidden;
+  width: calc(100% - 29px);
+  color: #FFFFFF;
+  
+  && span{
+    display: flex;
+    align-items: center;
+
+    svg{
+      margin: 0px 10px 0px 0px;
+    }
+  }
+
+  && p{
+    margin: 20px 0px 20px 0px;
+  }
+
+  && h2{
+    font-size: 40px;
+    color: #FFFFFF;
+    font-weight: 700;
+  }
+
+  && div{
+    background-color: #CE2E41;
+    padding: 20px 20px 20px 20px;
+    color: #FFFFFF;
+    border-radius: 5px;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0px 20px 0px;
+    width: max-content;
+    
+    span{
+      display: flex;
+      align-items: center;
+      margin: 0px 10px 0px 10px;
+      
+      svg{
+        margin: 0px 10px 0px 0px;
+      }
+    }
+
+    p{
+      display: flex;
+      align-items: center;
+      margin: 0px 0px 0px 0px;
+    }
+  }
+
+}
+
+.garantiya_contacts_fon{
+  position: absolute;
+  right: 0%;
+  bottom: 0;
+  top: 25%;
+}
+.garantiya_info{
+  padding: 40px 40px 40px 40px;
+  background-color: #FFFFFF;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  margin: 0px auto 125px auto;
+
+  && span{
+    font-size: 25px;
+    font-weight: 700;
+    display: flex;
+    width: 100%;
+  }
+  
+  && p{
+    display: flex;
+    width: 100%;
+    margin: 0px 0px 20px 0px;
+  }
+
+  && div{
+    display: flex;
+    align-items: center;
+    margin: 0px 0px 20px 0px;
+    
+    svg{
+      margin: 0px 10px 0px 0px;
+    }
+  }
+  && ul{
+    margin: 0px 0px 20px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.garantiya_info.garantiya_info span{
+  margin: 0px 0px 20px 0px;
+}
+
+
+.p-tablist-tab-list{
+  margin: 0px 0px 0px 0px!IMPORTANT;
+}
+
+.fuck_layer{
+ padding: 0px 0px 0px 25px;
+ margin: 0px 0px 125px 0px!IMPORTANT;
+ margin: 0 auto 50px auto!IMPORTANT;
+ display: flex;
+ gap: 50px;
+ max-width: 1320px;
+}
+.fuck{
+  width: 50%;
+  padding: 35px 20px 35px 45px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  gap: 10px;
+
+  && span{
+    font-size: 25px;
+    font-weight: 700;
+  }
+
+  && p{
+    font-size: 17px;
+  }
+}
+.fuck_svg{
+  position: absolute;
+  left: -25px;
+  top: 25px;
+}
+.fuck_phone{
+  display: flex;
+  padding: 0px 0px 0px 0px;
+  gap: 10px;
+
+  && span{
+    font-size: 20px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap:10px;
+    margin: 0px 10px 0px 0px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.other_sales{
+  margin: 125px auto auto auto;
+  && h2{
+    font-size: 40px;
+    font-weight: 700;
+  }
+}
+.sale_section{
+  padding: 10px 0px 125px 0px;
+}
+.sale_info{
+  && div{
+    padding: 20px 40px 20px 40px;
+    width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 5px;
+
+    span{
+      margin: 0px 20px 0px 0px;
+    }
+  }
+
+  && SaleInfo{
+    color: #777777;
+  }
+
+  && span{
+    margin: 0px 20px 0px 0px;
+  }
+
+  && a{
+    margin: 0px 10px 0px 0px;
+  }
+}
+
+.sale_layer{
+  display: flex;
+  gap: 20px;
+  
+  && img{
+    width: 100%;
+    height: 100%;
+    max-width: 312px;
+    max-height: 312px;
+    min-width: 312px;
+    min-height: 312px;
+    border-radius: 5px;
+  } 
+
+}
+.tab_content{
+  display: flex;
+  gap: 2%;
+  width: 100%;
+  flex-wrap: wrap;
+  background-color: #FFFFFF;
+  padding: 40px 40px 40px 40px;
+  border-radius: 5px;
+  width: 100%;
+
+  && h2{
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0px 0px 0px 0px;
+  }
+
+  && p{
+    margin: 20px 0px 0px 0px;
+  }
+}
+.p-tablist-tab-list{
+  flex-direction: column!IMPORTANT;
+}
+.sale_info{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.sale_item{
+  width: 100%;
+  padding: 0px 0px 0px 0px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  margin: 0px 0px 20px 0px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  overflow: hidden;
+
+  && span{
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  && img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    max-height: 195px;
+    max-width: 195px;
+  }
+
+  && SaleInfo{
+    color: #777777;
+  }
+
+  && a{
+    color: #CE2E41;
+  }
+}
+.working_time{
+  background-color: #ffffff;
+  padding: 40px 40px 40px 40px;
+  border-radius: 5px;
+  margin: 125px auto 20px auto;
+  display: flex;
+  align-items: flex-start;
+
+  && svg{
+    margin: 0px 15px 0px 0px;
+    min-width: 35px;
+    min-height: 35px;
+  }
+  && h2{
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0px 0px 20px 0px;
+  }
+  && h3{
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0px 0px 10px 0px;
+    
+  }
+}
+.company_button{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px 0px 0px 0px;
+}
+.company_info{
+  padding: 40px 40px 40px 40px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  margin: 0px auto 125px auto;
+  && li{
+    display: flex;
+    width: 100%;
+  }
+  && div{
+    display: flex;
+    width: 100%;
+  }
+  && span{
+    width: 49%;
+    display: flex;
+  }
+  && h2{
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0px 0px 20px 0px;
+  }
+  && a button{
+    background-color: #CE2E411A;
+    width: 100%;
+    max-width: 215px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 25px 25px 25px 25px;
+  }
+}
+
+.tab_list_custom_page{
+  display: flex;
+  flex-direction: column;
+  
+}
+.p-tablist-tab-list{
+  flex-direction: column!IMPORTANT;
+}
+.tab_list_custom_page .p-tablist-tab-list{
+  flex-direction: column!IMPORTANT;
+}
+.company_info{
+  && button{
+    color: #CE2E41;
+    min-width: max-content;
+    width: max-content;
+
+    span{
+      width: max-content;
+      min-width: max-content;
+      margin: 0px 0px 0px 0px;
+    }
+  }
+}
+
+.tabs_layer{
+  padding: 20px 0px 125px 0px;
+  display: flex;
+  /* justify-content: space-between;
+  flex-direction: row; */
+}
+.tab_content{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tab_navigate{
+  width: 50%;
+}
+.tab_adres{
+  width: 40%;
+  && h2{
+    font-size: 40px;
+    font-weight: 700;
+  }
+
+  && span{
+    display: flex;
+    align-items: center;
+    margin: 20px 0px 50px 0px;
+  }
+
+  && h3{
+    font-size: 25px;
+    font-weight: 700;
+    margin: 20px 0px 20px 0px;
+  }
+}
+
+.p-tablist-content{
+  overflow: hidden!IMPORTANT;
+  overflow-y: auto!IMPORTANT;
+  overflow-x: auto!IMPORTANT;
+}
+@media (max-width: 1200px){
+  .index-tab{
+    min-width: 50%!IMPORTANT
+  }
+}
+
+
+@media (max-width: 979px){
+
+  .ul_card.ul_card svg{
+    min-width: 25px;
+    min-height: 25px;
+  }
+  .ul_info.ul_info span{
+    font-size: 18px;
+  }
+
+  .physic_card.physic_card svg{
+    min-width: 27px;
+    min-height: 27px;
+  }
+  .fuck{
+    width: 90%;
+  }
+  .phusic_info.phusic_info span{
+    font-size: 20px;
+  }
+  .phusic_info{
+    padding: 20px 20px 20px 20px;
+  }
+  
+  .faq_section{
+    padding: 0px 0px 50px 0px;
+  }
+  .contact_section{
+    margin: auto auto 50px auto;
+  }
+  .contact_section.contact_section form{
+    align-items: flex-start;
+  }
+  .contact_section.contact_section h2{
+    font-size: 25px;
+  }
+  .contact_section.contact_section p{
+    font-size: 15px;
+  }
+  .garantiya_contacts{
+    padding: 20px 20px 20px 20px;
+    margin: 0 auto 50px auto;
+  }
+  .garantiya_contacts.garantiya_contacts h2{
+    font-size: 25px;
+  }
+  .garantiya_contacts.garantiya_contacts div{
+    font-size: 15px;
+  } 
+  .sale_info{
+    && div{
+      padding: 20px 20px 20px 20px;
+    }
+  }
+  .sale_title{
+    flex-direction: column;
+    gap: 10px;
+    display: flex;
+  }
+  .sale_item{
+    gap: 20px;
+    font-size: 13px;
+
+    && img{
+      width: 100vw;
+      height: auto;
+      max-width: 23vw;
+      object-fit: cover;
+    }
+
+    && li{
+      flex-direction: column;
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-start;
+      text-align: left;
+    }
+    && ul{
+      display: flex;
+      gap: 10px;
+      flex-direction: column;
+    }
+    && div{
+      padding: 10px 10px 10px 0px;
+    }
+  }
+  .sale_item.sale_item span{
+    font-size: 14px;
+  }
+    .tabs_layer{
+      padding: 50px 0px 50px 0px!IMPORTANT;
+      padding: 0px 0px 0px 0px!IMPORTANT;
+    }
+
+    .tab_adres{
+      width: 50%;
+      && h2{
+        font-size: 25px;
+      }
+      
+    }
+    .p-tab{
+      font-size: 14px;
+    }
+    .tab_adres.tab_adres span{
+      margin: 10px 0px 10px 0px;
+    }
+    .tab_adres.tab_adres h3{
+      font-size: 20px;
+    }
+    .p-tabpanels{
+      && p{
+        font-size: 14px;
+      }
+    }
+    .working_time{
+      margin: 50px auto 0px auto;
+      padding: 20px 20px 20px 20px;
+
+      && h3{
+        font-size: 20px;
+      }
+
+      && svg{
+        min-width: 25px;
+        min-height: 25px;
+      }
+    }
+    .company_info{
+      padding: 20px 20px 20px 20px;
+      margin: 20px auto 50px auto;
+    }
+    .company_info.company_info h2{
+      font-size: 20px;
+    }
+    .company_info.company_info span{
+      font-size: 14px;
+    }
+    .other_sales.other_sales h2{
+      font-size: 25px;
+    }
+    .other_sales{
+      margin: 50px auto auto auto;
+    }
+    .sale_section{
+      margin: 10px auto 50px auto;
+      padding: 0px 0px 0px 0px;
+    }
+
+    .fuck_layer{
+      padding: 0px 20px 0px 45px;
+    }
+
+    .fuck{
+      && span{
+        font-size: 20px;
+      }
+    }
+    .garantiya_info{
+      margin: auto auto 50px auto;
+    }
+    .content.tabs_layer{
+      margin: auto auto 50px auto;
+    }
+
+
+    .physic.physic .fuck span{
+      font-size: 18px;
+    }
+    .ul-text{
+      padding: 20px 20px 20px 20px;
+    }
+}
+
+
+@media (max-width: 679px){
+  .pay_physics_layer{
+    flex-direction: column;
+  }
+  .pay_physics_layer .physic{
+    width: 100%;
+    flex-direction: column;
+  }
+  .physic_card{
+    width: 100%;
+    padding: 10px 10px 10px 10px;
+    padding: 20px 20px 20px 20px;
+  }
+  .physic_card.physic_card svg{
+    min-width: 25px;
+    min-height: 25px;
+    height: 25px;
+    width: 25px;
+  }
+  .faq_section{
+    padding: 0px 0px 40px 0px;
+  }
+  .contact_section{
+    margin: auto auto 40px auto;
+  }
+  .contact_section.contact_section form{
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 20px 20px 20px;
+    div{
+      width: 100%;
+    }
+  }
+  .garantiya_contacts.garantiya_contacts div{
+    width: 100%;
+    align-items: flex-start;
+    justify-content: flex-start;
+    p{
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+
+      svg{
+        margin: 0px 10px 0px 0px;
+      }
+    }
+    span{
+      width: 100%;
+      padding: 0px 0px 0px 0px;
+      margin: 10px 0px 0px 0px;
+    }
+  }
+  .garantiya_contacts.garantiya_contacts h2{
+    font-size: 20px;
+  }
+  .sale_section{
+    margin: 0 auto;
+  }
+  .sale_layer{
+    flex-direction: column;
+
+    && img{
+      width: 100%;
+      max-width: 100%;
+    }
+  }
+  .p-tablist-tab-list{
+      margin: 0px 0px 10px 0px!IMPORTANT;
+    }
+
+  .sale_item{
+    flex-direction: column;
+    width: 100%;
+
+    && img{
+      width: 100%;
+      max-width: 100%;
+      max-height: auto;
+    }
+
+    && div{
+      padding: 0px 10px 20px 20px;
+    }
+  }
+.fuck_layer{
+ padding: 0px 20px 0px 35px;
+ margin: 0px 0px 125px 0px!IMPORTANT;
+ margin: 0;
+ display: flex;
+ gap: 20px;
+ flex-direction: column;
+}
+.fuck{
+  width: 100%;
+  padding: 20px 20px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  gap: 10px;
+  margin: 0px 0px 2% 0px;
+
+  && span{
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  && p{
+    font-size: 17px;
+  }
+}
+.fuck_svg{
+  position: absolute;
+  left: -25px;
+  top: 20px;
+}
+.fuck_phone{
+  display: flex;
+  padding: 0px 0px 0px 0px;
+  gap: 10px;
+
+  && span{
+    font-size: 20px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap:10px;
+    margin: 0px 10px 0px 0px;
+  }
+}
+  .tab_content{
+    gap: 4%;
+    /* width: 100%;
+    flex-direction: column; */
+  }
+  .tab_adres{
+    width: 100%;
+  }
+  .tab_navigate{
+    width: 100%;
+  }
+  .fuck_svg{
+    width: 35px;
+    height: 35px;
+    left: -17.5px;
+    top: 15px;
+  }
+  .fuck.fuck p{
+    font-size: 14px;
+  }
+  .company_button{
+    flex-direction: column;
+    gap:20px;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  .fuck_layer{
+    margin: 0px 0px 40px 0px!IMPORTANT;
+  }
+  .pay_physics_layer .physic:nth-last-child(2){
+    padding: 0px 0px 0px 20px!IMPORTANT;
+  }
+  .phusic_info{
+    flex-direction: column;
+    gap: 10px;
+  }
+  .phusic_info div{
+    width: 100%;
+    max-width: 100%;
+  }
+  .phusic_info div:first-child{
+    width: 100%;
+  }
+  .phusic_info div:last-child{
+    width: 100%;
+  }
+  .p-tablist-tab-list{
+    margin: 0px 0px 0px 0px!IMPORTANT;
+  }
+  .pay_ul_layer{
+    flex-direction: column;
+  }
+  .ul{
+    width: 100%;
+    flex-direction: column;
+  }
+  .ul_card{
+    width: 100%;
+  }
+  .ul_card.ul_card svg{
+    width: 25px;
+    height: 25px;
+  }
+  .ul_ul_ul{
+    padding: 0px 0px 0px 25px;
+    margin: 0px 0px 4% 0px;
+  }
+  .ul_info{
+    padding: 20px 20px 20px 29px;
+  }
+}
+</style>

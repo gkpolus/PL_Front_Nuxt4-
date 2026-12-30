@@ -1,0 +1,50 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt-modules/lazy-load": "^0.2.0",
+    "@nuxt/ui": "2.21.0",
+    "@pinia/nuxt": "^1.0.1",
+    "@primevue/nuxt-module": "4.5.5",
+    "@primevue/themes": "4.5.4",
+    "@vue/devtools-api": "^8.1.5",
+    "axios": "^1.8.4",
+    "maz-ui": "^3.50.1",
+    "nuxt": "^4.4.8",
+    "nuxt-owl-carousel": "^0.0.3",
+    "pinia": "^4.0.2",
+    "primevue": "4.5.5",
+    "proxima-vue": "^0.4.6",
+    "vue": "3.5.40",
+    "vue-owl-carousel": "^2.0.3",
+    "vue-router": "4.5.0",
+    "vue-slick-carousel": "^1.0.6",
+    "vue-the-mask": "^0.11.1",
+    "vue3-carousel-nuxt": "1.1.6"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e",
+  "devDependencies": {
+    "@storefront-ui/nuxt": "^2.5.4",
+    "vite-svg-loader": "^5.1.0"
+  },
+  "resolutions": {
+    "vue": "3.5.40",
+    "@vue/compiler-core": "3.5.40",
+    "@vue/compiler-dom": "3.5.40",
+    "@vue/compiler-sfc": "3.5.40",
+    "@vue/compiler-ssr": "3.5.40",
+    "@vue/reactivity": "3.5.40",
+    "@vue/runtime-core": "3.5.40",
+    "@vue/runtime-dom": "3.5.40",
+    "@vue/server-renderer": "3.5.40",
+    "@vue/shared": "3.5.40"
+  }
+}

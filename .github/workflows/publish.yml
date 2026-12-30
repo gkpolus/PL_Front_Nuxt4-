@@ -1,0 +1,25 @@
+name: Deploy
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-front
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: ${{ github.repository == 'gkpolus/PL_Front_Nuxt4-' }}
+    runs-on: self-hosted
+    steps:
+      - name: Забрать код prod
+        run: |
+          set -euo pipefail
+          cd /opt/shop_2025
+          git fetch origin
+          git checkout -f -B main origin/main
+      - name: Выложить фронт на сервер
+        run: bash /opt/shop_2025/.github/scripts/deploy-server.sh

@@ -1,0 +1,53 @@
+    <section>   
+      <div class="indexBannerLayout">
+        <div class="indexBannerImgLayout">
+          <img class="indexBannerImg" src="~/assets/img/index_banner.png" alt="">
+        </div>
+        <div class="content IndexBanner">
+          <div class="indexBannerTitle">
+            <h1>
+              <!-- <span style="color: #CE2E41;">
+                Строительные материалы <br>
+                по оптовым ценам
+              </span>  -->
+              <span style="color: #CE2E41;">
+              Строительные материалы <br> по оптовым ценам
+              </span>
+              от проверенных производителей с доставкой по всей России
+              <!-- от проверенных
+              производителей с доставкой по России -->
+            </h1>
+            <p>
+              <!-- <span style="color: #CE2E41;">60%+ закупок</span> строительными материалами <span style="color: #CE2E41;">закроете в одном месте</span> -->
+              Соберем 60% заказа в одном месте
+            </p>
+          
+            <div class="indexBannerDesc">
+              <span>
+                <svg width="8" height="9" viewBox="0 0 8 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="4" cy="4.5" r="4" fill="#CE2E41"/>
+                </svg>
+                cтроителям
+
+                &nbsp;&nbsp;
+
+                <svg width="8" height="9" viewBox="0 0 8 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="4" cy="4.5" r="4" fill="#CE2E41"/>
+                </svg> снабженцам
+                &nbsp;&nbsp;
+                <svg width="8" height="9" viewBox="0 0 8 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="4" cy="4.5" r="4" fill="#CE2E41"/>
+                </svg>
+                частным мастерам
+                <!-- Строителям, снабженцам, прорабам -->
+              </span>
+              <!-- <span>
+                <svg width="8" height="9" viewBox="0 0 8 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="4" cy="4.5" r="4" fill="#CE2E41"/>
+                </svg>
+                Частным лицам занимающихся ремонтом или стройкой</span> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
